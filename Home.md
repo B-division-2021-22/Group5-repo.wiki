@@ -1,5 +1,8 @@
-# ED-1
-## **TEAM NUMBER-05**
+# 1.Problem Defination
+## Need statement :
+Home Automation Industry,is in need of automated cleaning and sweeping machine which requires no human intervention and can sense the dirt accumulation(clean only when required)
+## 1.1 Question And Answers
+              Table 1: Questions and Answers
 |S.no| Questions| Answers| Objective| Function| Constraint|
 |----|----------|--------|----------|---------|-----------|
 | 1|Do you need the machine to be automatic or semiautomatic?|Semi-automatic|Yes|-|-|
@@ -15,7 +18,67 @@
 | 11|Which material(sponge/cotton string) do you prefer for moping?|Cotton string|Yes|-|-|
 | 12|Should the machine be user friendly?|Yes|Yes|-|-|
 
+# 1.2 Basic survey and requirements
+           Table 2: observations from a literature survey
+|S.NO|Observations from survey|Requirements|
+|----|------------------------|------------|
+|01|Weight of the machine|It should be easy to carry and portable|
+|02|Minimum operable time|It should work for atleast 2 hrs|
+|03|Cost|Machine should be built in mminimum budget|
+|04|Materials to be used|light weight and non toxic materials to be used|
 
-## **PROBLEM DEFINITION**
-Design a semi-automatic floor cleaning machine. Which is user friendly for a moping purpose, with the system of sprinkling of water from the machine itself and moping material should be made up of cotton string, and machine shouls have wireless connection and work continuously for minimum 2 hours and giving the signal when work is completed. The outer covering of the machine should made up of attractive material with any colour, with the dimention of 2ft * 2ft, in the budget of 3000. 
+# 1.3 Identifying client's objectives
+
+Step 1 : Prepare a list of design objectives
+
+               Table 3: objectives identified
+|S.NO|Objectives|
+|----|----------|
+|01|Machine should be Semi-automatic|
+|02|Machine should be portable|
+|o3|The machine should be attractive and coloured|
+|04|Cotton string should be used as moping material|
+|05|The machine should be user friendly|
+
+###  Problem defination version 1.1:-
+Design a semi-automatic floor cleaning machine,which hygienically cleans floor,is portable and user friendly 
+
+# 1.4 Identify constraints
+Step 1 : Prepare a list of design constraints
+
+                Table 4: Identified Constraints
+|S.NO|Constraints|
+|----|-----------|
+|01|Machine should be less weighted|
+|02|Dimensions 2 cubic ft|
+|03|Machine should sweep as well as mop the floor|
+|04|Machine should sprinkle water by itself while moping|
+|05|The machine should work for minimum two hours|
+|06|Cost of the machine should be upto Rs-3000|
+
+### Problem defination version 1.2:-
+
+Design a semi-automatic floor cleaning machine,which hygienically cleans floor,is portable and user friendly.Machine must not exceed the volume of 2 cubic feets,should be able to cleen floor for atleast 2hrs,budget to build the machine should not exceed 3000Rs.
+
+## 1.5 Establish Functions
+
+Step 1: Prepare a list of design functions
+
+               Table 5: Identified Functions
+|S.NO|Functions|
+|----|---------|
+|01|Clean the floor|
+|02|Hygenic cleaning|
+|03|Should give a signal when work is done|
+|04|It should be wireless| 
+
+### Problem defination version 1.3 :-
+
+Design a semi-automatic floor cleaning machine,which hygienically cleans floor,is portable and user friendly.Machine must not exceed the volume of 2 cubic feets,should be able to cleen floor for atleast 2hrs,budget to build the machine should not exceed 3000Rs.Machine should give a signal when the cleaning is done,it should be wireless
+
+
+            
+
+
+
 
