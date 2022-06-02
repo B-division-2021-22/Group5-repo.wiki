@@ -36,12 +36,12 @@ Step 1 : Prepare a list of design objectives
 |----|----------|
 |01|Machine should be Semi-automatic|
 |02|Machine should be portable|
-|o3|The machine should be attractive and coloured|
+|o3|The machine should be attractive and colored|
 |04|Cotton string should be used as moping material|
 |05|The machine should be user friendly|
 
 ###  Problem defination version 1.1:-
-Design a semi-automatic floor cleaning machine,which hygienically cleans floor,is portable and user friendly 
+Design a semi-automatic floor cleaning machine, which hygienically cleans floor, and is portable and user friendly. 
 
 # 1.4 Identify constraints
 Step 1 : Prepare a list of design constraints
@@ -58,7 +58,7 @@ Step 1 : Prepare a list of design constraints
 
 ### Problem defination version 1.2:-
 
-Design a semi-automatic floor cleaning machine,which hygienically cleans floor,is portable and user friendly.Machine must not exceed the volume of 2 cubic feets,should be able to cleen floor for atleast 2hrs,budget to build the machine should not exceed 3000Rs.
+Design a semi-automatic floor cleaning machine, which hygienically cleans floor,is portable and user friendly. Machine must not exceed the volume of 2 cubic feetsshould be able to clean floor for atleast 2hrs,budget to build the machine should not exceed 3000Rs.
 
 ## 1.5 Establish Functions
 
@@ -74,7 +74,21 @@ Step 1: Prepare a list of design functions
 
 ### Problem defination version 1.3 :-
 
-Design a semi-automatic floor cleaning machine,which hygienically cleans floor,is portable and user friendly.Machine must not exceed the volume of 2 cubic feets,should be able to cleen floor for atleast 2hrs,budget to build the machine should not exceed 3000Rs.Machine should give a signal when the cleaning is done,it should be wireless
+Design a semi-automatic floor cleaning machine, which hygienically cleans floor, is portable and user friendly. Machine must not exceed the volume of 2 cubic feets, should be able to clean floor for atleast 2hrs,budget to build the machine should not exceed 3000Rs.Machine should give a signal when the cleaning is done, and it should be wireless.
+
+# 2.Conceptual Design and Product Architecture
+## 2.1 Establishing Functions
+        Table 1: list of all identified functions
+|SI.No|Functions|
+|-----|---------|
+|1|Clean the floor|
+|2|Hygenic cleaning|
+|3|Sense the dust|
+|4|Dust stores in a storage box|
+|5|Give signals after process completion|
+|6| Work automatically| 
+
+
 
 
             
