@@ -12,10 +12,10 @@ Home Automation Industry,is in need of automated cleaning and sweeping machine w
 | 5|Do you require any signals/sound, to know that machine has completed its work?|Yes|-|Yes|-|
 | 6|You want machine to work with wire connection/wireless connection?|Wireless|-|Yes|-|
 | 7|How long do you need the machine to be worked continuously?|2 hours|-|-|Yes|
-| 8|Do you need the machine to sprinkle water from itself for moping?|Yes|-|-|Yes|
+| 8|Do you need the machine to sense the dust?|Yes|-|-|Yes|
 | 9|Do you need a machine covered up with attractive material?|Yes|Yes|-|-|
 | 10|For outer covering  do you need any particular color?|Any color|Yes|-|-|
-| 11|Which material(sponge/cotton string) do you prefer for moping?|Cotton string|Yes|-|-|
+| 11|Which system do you need for intaking of dust?|Yes|-|-|
 | 12|Should the machine be user friendly?|Yes|Yes|-|-|
 
 # 1.2 Basic survey and requirements
