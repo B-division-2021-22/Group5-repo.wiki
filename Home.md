@@ -76,23 +76,5 @@ Step 1: Prepare a list of design functions
 
 Design a semi-automatic floor cleaning machine, which hygienically cleans floor, is portable and user friendly. Machine must not exceed the volume of 2 cubic feets, should be able to clean floor for atleast 2hrs,budget to build the machine should not exceed 3000Rs.Machine should give a signal when the cleaning is done, and it should be wireless.
 
-# 2.Conceptual Design and Product Architecture
-## 2.1 Establishing Functions
-        Table 1: list of all identified functions
-|SI.No|Functions|
-|-----|---------|
-|1|Clean the floor|
-|2|Hygenic cleaning|
-|3|Sense the dust|
-|4|Dust stores in a storage box|
-|5|Give signals after process completion|
-|6| Work automatically| 
-
-
-
-
-            
-
-
 
 
