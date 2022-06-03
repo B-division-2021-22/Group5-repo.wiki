@@ -27,3 +27,4 @@
 
 
 ## 2.5 Establishing Means - Morphological Chart
+![Screenshot_20220603-204436_Office (1)](https://user-images.githubusercontent.com/105427772/171883133-7490a7a4-8333-41f9-85d6-46a7bb11f1a1.jpg)
