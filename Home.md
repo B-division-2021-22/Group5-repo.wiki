@@ -24,7 +24,7 @@ Home Automation Industry,is in need of automated cleaning and sweeping machine w
 |----|------------------------|------------|
 |01|Weight of the machine|It should be easy to carry and portable|
 |02|Minimum operable time|It should work for atleast 2 hrs|
-|03|Cost|Machine should be built in mminimum budget|
+|03|Cost|Machine should be built in minimum budget|
 |04|Materials to be used|light weight and non toxic materials to be used|
 
 # 1.3 Identifying client's objectives
@@ -72,7 +72,7 @@ Step 1: Prepare a list of design functions
 |03|Should give a signal when work is done|
 |04|It should be wireless| 
 
-### Problem defination version 1.3 :-
+### Problem definition version 1.3 :-
 
 Design a semi-automatic floor cleaning machine, which hygienically cleans floor, is portable and user friendly. Machine must not exceed the volume of 2 cubic feets, should be able to clean floor for atleast 2hrs,budget to build the machine should not exceed 3000Rs.Machine should give a signal when the cleaning is done, and it should be wireless.
 
