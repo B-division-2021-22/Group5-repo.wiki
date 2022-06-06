@@ -7,7 +7,7 @@ Home Automation Industry,is in need of automated cleaning and sweeping machine w
 |----|----------|--------|----------|---------|-----------|
 | 1|Do you need the machine to be automatic or semiautomatic?|Semi-automatic|Yes|-|-|
 | 2|How much budget you can afford for a machine?|Rs.3000|-|-|Yes|
-| 3|For what dimension you want machine to be done?|2ft * 2ft|-|-|Yes|
+| 3|What should be the dimension of your machine?|2ft * 2ft|-|-|Yes|
 | 4|Do you need the machine to sweep as well as mop?|If it is possible to do within our budget you can do.|-|-|Yes|
 | 5|Do you require any signals/sound, to know that machine has completed its work?|Yes|-|Yes|-|
 | 6|You want machine to work with wire connection/wireless connection?|Wireless|-|Yes|-|
