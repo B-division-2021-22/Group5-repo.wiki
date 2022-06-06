@@ -15,7 +15,7 @@ Home Automation Industry,is in need of automated cleaning and sweeping machine w
 | 8|Do you need the machine to sense the dust?|Yes|-|-|Yes|
 | 9|Do you need a machine covered up with attractive material?|Yes|Yes|-|-|
 | 10|For outer covering  do you need any particular colour?|Any colour|Yes|-|-|
-| 11|Which system do you need for intaking of dust?|Artificial intellegence|-|yes|-|
+| 11|Which system do you need for intaking of dust?|Artificial intelligence|-|yes|-|
 | 12|Should the machine be user friendly?|Yes|Yes|-|-|
 
 # 1.2 Basic survey and requirements
